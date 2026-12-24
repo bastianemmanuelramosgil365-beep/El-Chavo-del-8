@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">El Chavo del 8</string>
+    <string name="titulo_principal">El Chavo del 8</string>
+    <string name="creditos">Creado por Bastian Ramos</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="cerrar_reproductor">Cerrar reproductor</string>
+    <string name="capitulo_anterior">Capítulo anterior</string>
+    <string name="capitulo_siguiente">Capítulo siguiente</string>
+    <string name="pausar">Pausar</string>
+    <string name="reproducir">Reproducir</string>
+    <string name="desc_lista">Lista de capítulos</string>
+    <string name="desc_reproductor">Pantalla de reproducción de video</string>
+    <string name="desc_tiempo_actual">Tiempo actual de reproducción</string>
+    <string name="desc_barra_progreso">Barra de progreso del video</string>
+    <string name="desc_duracion">Duración total del video</string>
+</resources>
